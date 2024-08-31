@@ -9,5 +9,5 @@ pip install torch torchvision torchaudio --index-url https://download.pytorch.or
 pip install -r requirements.txt
 rm -rf .eggs && pip install -e .
 python setup.py sdist bdist_wheel
-ls -l dist/facexlib-0.3.1.dev0-py3-none-any.whl
+ls -l dist/facexlib-0.3.0-py3-none-any.whl
 ```
